@@ -5,16 +5,25 @@ format: jb-book
 parts:
 - caption: About
   chapters:
-    - title: Geosmart Website
+    - title: GeoSMART Website
       url: https://geo-smart.github.io/index.html
     - title: Project Pythia Foundations
       url: https://foundations.projectpythia.org/landing-page.html
-    - title: About Use Case Library
-      file: chapters/Introduction
+    - title: GitHub Repository
+      url: https://github.com/geo-smart/Flood-risk-ML
+    - file: chapters/Introduction
 
-- caption: Chapter One
+- caption: Tutorial
   chapters:
-    - file: chapters/chapter2
+    - file: EDS_paper/Building_Classification
+
+- caption: Further Experiments
+  chapters:
+    - file: EDS_paper/Create_ML_Models_Focal_Loss
+    - file: EDS_paper/BayesianClassification_Binary
+    - file: EDS_paper/BayesianClassification
+    - file: EDS_paper/BayesianClassification_Alabama
+
 - caption: Reference
   chapters:
     - file: reference/glossary

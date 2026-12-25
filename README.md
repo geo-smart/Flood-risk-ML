@@ -1,4 +1,4 @@
-# Geosmart Use Case Jupyter Book
+# Flood Risk Machine Learning
 
 [![Deploy](https://github.com/geo-smart/Flood-risk-ML/actions/workflows/deploy.yaml/badge.svg)](https://github.com/geo-smart/Flood-risk-ML/actions/workflows/deploy.yaml)
 [![Jupyter Book Badge](https://jupyterbook.org/badge.svg)](https://geo-smart.github.io/Flood-risk-ML)
@@ -7,5 +7,4 @@
 [![Open in Collab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/geo-smart/Flood-risk-ML)
 
 
-This repository stores a skeleton of a GeoSMART use case book.<br>
-Click on "use this template" to get started.
+A machine learning tutorial on building classification for flood risk assessment, published as a [Jupyter Book](https://geo-smart.github.io/Flood-risk-ML).

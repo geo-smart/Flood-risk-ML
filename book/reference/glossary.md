@@ -11,7 +11,7 @@
 
 [BinderHub](https://binderhub.readthedocs.io)
   The underlying technology of mybinder.org, BinderHub is an open source tool
-  that utilizes a JupyterHub`= in order to provide live, reproducible
+  that utilizes a JupyterHub in order to provide live, reproducible
   interactive computing environments that users define on GitHub.
 
 [Conda](https://docs.conda.io)
@@ -61,5 +61,21 @@
 
 ## Topical (Use Case Specific)
 ```{glossary}
-< TODO: Fill Out >
+Balanced accuracy
+  The average of the recall obtained on each class. Useful when classes are imbalanced.
+
+Random forest
+  A model that combines many decision trees to make a prediction.
+
+Permutation importance
+  A measure of how much a model's accuracy drops when one feature's values are randomly shuffled.
+
+Undersampling
+  Removing examples from the majority class to better balance the class distribution.
+
+Threshold moving
+  Changing the probability cutoff used to assign a class.
+
+100-year flood
+  A flood with a 1-percent chance of occurring in any given year.
 ```
